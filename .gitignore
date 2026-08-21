@@ -1,0 +1,30 @@
+# Frontend
+frontend-react-ts/node_modules/
+frontend-react-ts/dist/
+frontend-react-ts/.env.local
+frontend-react-ts/.env.*.local
+
+# Backend
+backend-spring/target/
+backend-spring/.classpath
+backend-spring/.project
+backend-spring/.settings/
+backend-spring/*.log
+
+# IDE
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+Thumbs.db
+.DS_Store
